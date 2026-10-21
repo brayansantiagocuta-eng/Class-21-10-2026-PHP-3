@@ -2,7 +2,7 @@
 declare(strict_types=1); // tipado estricto (recomendado)
 
 function saludar() {
-    echo "¡Hola, bienvenido a PHP!\n";
+    echo "Holaaaa-a como es-tasss?\n";
 }
 
 saludar(); // llamada
